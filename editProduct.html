@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JapanTrip - Modifica Prodotto</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="backoffice.html">
+                <img src="loghi/logo_piccolo.png" width="30" height="30" class="d-inline-block align-top" alt="Logo">
+                JapanTrip Admin
+            </a>
+        </div>
+    </nav>
+
+    <div class="container mt-5">
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <div class="card shadow">
+                    <div class="card-header bg-warning text-white">
+                        <h4 class="mb-0"><i class="fas fa-edit"></i> Modifica Prodotto</h4>
+                    </div>
+                    <div class="card-body">
+                        <form id="product-form">
+                            <input type="hidden" id="product-id">
+
+                            <div class="mb-3">
+                                <label for="name" class="form-label">Nome *</label>
+                                <input type="text" class="form-control" id="name" required placeholder="Es. Monte Fuji">
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="description" class="form-label">Descrizione *</label>
+                                <textarea class="form-control" id="description" rows="3" required
+                                    placeholder="Descrizione del prodotto..."></textarea>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="brand" class="form-label">Brand *</label>
+                                <input type="text" class="form-control" id="brand" required
+                                    placeholder="Es. JapanTrip Destination">
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="imageUrl" class="form-label">URL Immagine *</label>
+                                <input type="text" class="form-control" id="imageUrl" required
+                                    placeholder="https://...">
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="price" class="form-label">Prezzo (€) *</label>
+                                <input type="number" class="form-control" id="price" required min="0" step="0.01">
+                            </div>
+
+                            <div class="d-grid gap-2">
+                                <button type="submit" class="btn btn-warning text-white" id="submit-btn">Aggiorna
+                                    Prodotto</button>
+                                <a href="backoffice.html" class="btn btn-secondary">Annulla</a>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="api.js"></script>
+    <script src="editProduct.js"></script>
+</body>
+
+</html>
